@@ -1,0 +1,74 @@
+---
+title: "Seth 2015"
+format: html
+date: 2026-12-02
+---
+
+## About
+
+This page captures Rick Gilmore's notes on @seth2015.
+
+## Introduction
+
+>perception emerges as a consequence of a more fundamental imperative towards homeostasis and control, and not as a process designed to furnish a detailed inner “world model” suitable for cognition and action planning. (p. 3)
+
+>This concept provides a natural way of thinking of the neural substrates of emotional and mood experiences, and also describes a common mechanism by which interoceptive and exteroceptive signals can be integrated to provide a unified experience of body ownership and conscious selfhood...
+
+I'll be curious to see how Seth manages the challenges of measuring interoceptive states with sufficient resolution that control theoretic models can be applied.
+
+>active inference can also involve seeking evidence that goes
+against current predictions, or that disambiguates multiple competing hypotheses. A nice example of the latter comes from self-modelling in evolutionary robotics, where multiple competing self-models are used to specify actions that are most likely to provide disambiguatory sensory evidence.
+
+This is an important point. 
+If active inference can produce confirmatory and disconfirmatory evidence, the process is *much* more powerful.
+I'll need to be convinced that maintaining and seeking evidence relevant to multiple models doesn't drown in excessive resource demands.
+
+>It also provides a solution to the challenge of perceptual presence within the setting of PP: perceptual presence obtains when the underlying predictive models are counterfactually rich, in the sense of encoding a rich repertoire of potential (but not necessarily executed) sensorimotor relations.
+
+The quoted passage derives from a paragraph comparing predictive processing (PP) with alternatives like enactive theories.
+I don't fully grasp the point Seth makes here, but the quoted passage reminds me of Gibsonian affordances.
+A quick search for "affordances" shows that Seth acknowledges a link, but we have to wait for that to play out.
+
+>even an exhaustive treatment [of the relevant empirical literature] would reveal that this literature so far provides only circumstantial support for the basics of PP, let alone for the extensions described here. Yet an advantage of PP theories is that they are grounded in concrete computational processes and neurocognitive architectures, giving us confidence that informative experimental tests can be devised. Implementing such an experimental agenda stands as a critical challenge for the future.
+
+Fair enough. I'm happy to give Seth the benefit of the doubt for now.
+
+## 2. The predictive brain and its cybernetic origins
+
+### 2.1 Predictive processing: The basics
+
+>PP starts with the assumption that in order to support adaptive responses, the brain must discover information about the external “hidden” causes of sensory signals. It lacks any direct access to these causes, and can only use informa tion found in the flux of sensory signals themselves. @seth2015 p. 4.
+
+An additional necessary assumption is that many sensory signals have discoverable causes.
+Nature has laws.
+The worlds our brains and bodies inhabit obey them.
+
+>The idea is that a brain operating this way will come to encode (in the form of predictive or generative models) a rich body of information about the sources of signals by which it is regularly perturbed (Clark 2013).
+
+So, in the language of Bayesian inference, I'd argue that brains operating in this way do not begin with uninformative priors.
+They might in some circumstances, but they need not.
+
+>Applied to cortical hierarchies, PP overturns classical notions of perception that describe a largely “bottom-up” process of evidence accumulation or feature detection. Instead, PP proposes that perceptual content is determined by top-down predictive signals emerging from multi-layered and hierarchically-organized generative models of the causes of sensory signals (Lee & Mumford 2003).
+
+Fair enough. We know that cortico-thalamic projections to V1, for example, far outnumber thalamo-cortical projections.
+So, the anatomy supports the claim.
+What happens when the top-down predictive signals are uninformative or immature?
+Obviously, I'm going to be looking for developmental implications throughout.
+
+>This means that the brain can induce accurate generative models of environmental hidden causes by operating only on signals to which it has direct access: predictions and prediction errors.
+
+Put another way, these predictions and prediction errors provide *local* information, deep within some network hierarchy, that reflect important error-related signals from higher up the chain.
+
+>Two further aspects of PP need to be emphasized from the outset. First, sensory prediction errors can be minimized either “passively”, by changing predictive models to fit incoming data (perceptual inference), or “actively”, by performing actions to confirm or test sensory predictions (active inference).
+
+>Second, predictions and prediction errors in a Bayesian framework have associated precisions (inverse variances, Figure 1). The precision of a prediction error is an indicator of its reliability, and hence can be used to determine its influence in updating top-down predictive models.
+
+Okay, so there's an understanding here that higher level predictions may be uninformative and a mechanism for, I presume, weighting the influence of bottom-up and top-down signals.
+
+>Precisions, like mean values, are not given but must be inferred on the basis of top-down models and incoming data; so PP requires that agents have expectations about precisions that are themselves updated as new data arrive (and new precisions can be estimated).
+
+Interesting.
+
+>Precision expectations can therefore balance the influence of different prediction-error sources on the updating of predictive models. And if prediction errors have low (expected) precision, predictive models may overwhelm error signals (hallucination) or elicit actions that confirm sensory predictions (active inference).
+
+I'm ready to see how this plays out.
